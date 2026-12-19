@@ -29,3 +29,15 @@ Random Forest performed better than Logistic Regression on imbalanced data.
 - Python
 - Pandas
 - Scikit-learn
+
+## Recorded Notebook Results (Minority Fraud Class `1`)
+Dataset is heavily imbalanced (`284,315` non-fraud vs `492` fraud), so minority-class Precision/Recall/F1 are more informative than overall accuracy (`1.00`).
+
+| Model | Precision (Fraud) | Recall (Fraud) | F1 (Fraud) | Support |
+|---|---:|---:|---:|---:|
+| Logistic Regression | `0.84` | `0.69` | `0.76` | 98 |
+| Random Forest | `0.94` | `0.82` | `0.87` | 98 |
+
+## Setup Note
+- `creditcard.csv.zip` is not bundled in this repository; download the dataset separately before re-running the notebook.
+- Completed as part of the Elevate Labs AI & ML Internship (guided learning assignment).
